@@ -1,2 +1,4 @@
-# -
+基于v1vi4n/com.huachenjie.shandong_school	Inverx/com.huachenjie.shandong_school Inverx/Reverse-Archive EasyRun（Zolohacker）FUCK-RUN（BieFan1029）项目在deepseekharness的帮助下完成
+所用到的抓包软件为srteam
 可以实现自由跑等功能，但阳光跑与自由跑的上传逻辑不一样，导致阳光跑没有步数等数据
+没有阳光跑上传的真实数据，要使得功能更完善可向agent提供阳光跑的真实抓跑数据
