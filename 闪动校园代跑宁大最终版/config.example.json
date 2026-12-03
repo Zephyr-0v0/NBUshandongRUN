@@ -1,0 +1,18 @@
+{
+  "accounts": {
+    "我的号": {
+      "jwt": "填抓包里的 Authorization（eyJ... 开头）",
+      "satoken": "填抓包里的 satoken（UUID 格式）"
+    }
+  },
+  "active": "我的号",
+  "device_id": "5776e2ed69df4bc489fe6e9e6fcba494eb9b6d0f",
+  "app_version": "8.8.5",
+  "build_version": "1",
+  "model_name": "iPhone 17 Pro",
+  "system_version": "27.3",
+  "sign_seed": "Z3MDTC9JATA1SSYB",
+  "run_img_secret": "STnuKS6lwrCo4OSSJup7sEMZ5SZYMNcq",
+  "default_distance": 3200,
+  "default_pace": 400
+}

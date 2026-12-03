@@ -1,0 +1,29 @@
+{
+  "accounts": {
+    "测试号": {
+      "jwt": "eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjI2MDkxNTE2MTQ0NjE4MDc4LCJleHAiOjE4MDEyMzg0MDAsInBob25lIjpudWxsLCJpYXQiOjE3OTYxMjY1ODh9.7eyF_zj9WeXP8T0xvKHsxCWUSvz-bFblHdb-zTmTuLk",
+      "satoken": "58c49e99-1e55-4307-b7da-09aab7abd8d4",
+      "device_id": "5776e2ed69df4bc489fe6e9e6fcba494eb9b6d0f"
+    },
+    "导入1202130459": {
+      "jwt": "eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjI2MDkxNjIxMDY1MDczOTIxLCJleHAiOjE4MDEzMjQ4MDAsInBob25lIjpudWxsLCJpYXQiOjE3OTYxODc3ODl9.KlzZMA1-H_8cg4v2s-aMXX55LH7Ui8JKAv42FMxlOfk",
+      "satoken": "30a865a3-2b84-4cc2-b102-17257c07f089",
+      "device_id": "1f44e463e2044669b1dd7102282950b98f722c42"
+    },
+    "导入1202131038": {
+      "jwt": "eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjI2MDkxNjIxMDY1MDczOTIxLCJleHAiOjE4MDEzMjQ4MDAsInBob25lIjpudWxsLCJpYXQiOjE3OTYxODgxNjd9.Hqcggg8WEetRiqkDDcHMKDH38izLk7nbD7NyDG9Nj5A",
+      "satoken": "8969e9ce-669a-4ac8-8b19-cbeb043a79e7",
+      "device_id": "1f44e463e2044669b1dd7102282950b98f722c42"
+    }
+  },
+  "active": "导入1202131038",
+  "device_id": "",
+  "app_version": "8.8.5",
+  "build_version": "1",
+  "model_name": "iPhone 17 Pro",
+  "system_version": "27.3",
+  "sign_seed": "Z3MDTC9JATA1SSYB",
+  "run_img_secret": "STnuKS6lwrCo4OSSJup7sEMZ5SZYMNcq",
+  "default_distance": 3200,
+  "default_pace": 400
+}
